@@ -3,7 +3,7 @@ resource "github_repository" "repo" {
   name        = var.repo_name
   description = var.repo_description
   visibility  = var.visibility
-  topics      = ["terraform", "iac", "devops"]
+  topics      = ["terraform", "iac", "devops", "mirea"]
 
   auto_init          = true        # первый коммит, чтобы появилась ветка main
   license_template   = var.license # файл LICENSE
@@ -11,7 +11,7 @@ resource "github_repository" "repo" {
 
   has_issues   = true
   has_projects = true
-  has_wiki     = true
+  has_wiki     = false
 
   allow_merge_commit     = false
   allow_rebase_merge     = true
