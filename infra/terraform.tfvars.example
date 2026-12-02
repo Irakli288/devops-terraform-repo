@@ -1,0 +1,7 @@
+github_owner   = "Irakli288"
+repo_name      = "devops-terraform-repo"
+visibility     = "public"
+license        = "mit"
+default_branch = "main"
+collaborators  = {}
+webhook_secret = "<сгенерировать: openssl rand -hex 20>"
